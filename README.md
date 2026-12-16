@@ -1,6 +1,6 @@
 # Schedule I Mod Pack
 
-Lean, Radio, Tattoo machine, Minimap and Police dog for **Schedule I** (game version 0.4.7f12, Windows, Steam).
+Lean, Hash brownies, Radio, Tattoo machine, Minimap and Police dog for **Schedule I** (game version 0.4.7f12, Windows, Steam).
 
 ## [⬇ Download](https://github.com/enrico12011201-eng/schedule1-mod-pack/releases/latest/download/Schedule1-ModPack.zip)
 
@@ -18,6 +18,7 @@ The installer finds your game by itself, backs up your saves and shows a code at
 | Mod | What it does |
 | --- | --- |
 | **Lean** | Cook it at the Lean Table, freeze ice, mix it, sell it or drink it. Ingredients at Gas-Mart, tables at the hardware stores. |
+| **Hash brownies** | Mix batter with weed, bake it, add sprinkles and cut it into 12 brownies. Ingredients at Gas-Mart, Stand Mixer, Oven and Cutting Table at the hardware stores. |
 | **Radio** | $200 at the hardware stores. Place it, press `E`, paste a YouTube link. Everyone nearby hears the same song. |
 | **Tattoo machine** | $250 at the hardware stores. Left click on a friend or right click for yourself, then draw on the skin. Mix any color with the color wheel. |
 | **Minimap** | `N` show/hide, `K` whole map, `,` and `.` zoom. |
