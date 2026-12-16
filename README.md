@@ -19,7 +19,7 @@ The installer finds your game by itself, backs up your saves and shows a code at
 | --- | --- |
 | **Lean** | Cook it at the Lean Table, freeze ice, mix it, sell it or drink it. Ingredients at Gas-Mart, tables at the hardware stores. |
 | **Radio** | $200 at the hardware stores. Place it, press `E`, paste a YouTube link. Everyone nearby hears the same song. |
-| **Tattoo machine** | $250 at the hardware stores. Left click on a friend or right click for yourself, then draw on the skin. |
+| **Tattoo machine** | $250 at the hardware stores. Left click on a friend or right click for yourself, then draw on the skin. Mix any color with the color wheel. |
 | **Minimap** | `N` show/hide, `K` whole map, `,` and `.` zoom. |
 
 The full instructions are in `README.txt` inside the ZIP.
