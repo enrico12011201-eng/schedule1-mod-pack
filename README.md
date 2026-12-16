@@ -1,6 +1,6 @@
 # Schedule I Mod Pack
 
-Lean, Radio, Tattoo machine and Minimap for **Schedule I** (game version 0.4.7f12, Windows, Steam).
+Lean, Radio, Tattoo machine, Minimap and Police dog for **Schedule I** (game version 0.4.7f12, Windows, Steam).
 
 ## [⬇ Download](https://github.com/enrico12011201-eng/schedule1-mod-pack/releases/latest/download/Schedule1-ModPack.zip)
 
@@ -21,6 +21,7 @@ The installer finds your game by itself, backs up your saves and shows a code at
 | **Radio** | $200 at the hardware stores. Place it, press `E`, paste a YouTube link. Everyone nearby hears the same song. |
 | **Tattoo machine** | $250 at the hardware stores. Left click on a friend or right click for yourself, then draw on the skin. Mix any color with the color wheel. |
 | **Minimap** | `N` show/hide, `K` whole map, `,` and `.` zoom. |
+| **Police dog** | Some patrols have a dog that smells drugs. Walk away before it barks, or throw a Dog Treat ($8 at Gas-Mart). It attacks anyone who hurts an officer or the dog. It can be knocked out or shot. |
 
 The full instructions are in `README.txt` inside the ZIP.
 
