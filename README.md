@@ -1,6 +1,6 @@
 # Schedule I Mod Pack
 
-Lean, Hash brownies, Radio, Tattoo machine, Minimap and Police dog for **Schedule I** (game version 0.4.7f12, Windows, Steam).
+Lean, Radio, Tattoo machine, Minimap and Police dog for **Schedule I** (game version 0.4.7f12, Windows, Steam).
 
 ## [⬇ Download](https://github.com/enrico12011201-eng/schedule1-mod-pack/releases/latest/download/Schedule1-ModPack.zip)
 
@@ -18,13 +18,25 @@ The installer finds your game by itself, backs up your saves and shows a code at
 | Mod | What it does |
 | --- | --- |
 | **Lean** | Cook it at the Lean Table, freeze ice, mix it, sell it or drink it. Ingredients at Gas-Mart, tables at the hardware stores. |
-| **Hash brownies** | Mix batter with weed, bake it, add sprinkles and cut it into 12 brownies. Ingredients at Gas-Mart, Stand Mixer, Oven and Cutting Table at the hardware stores. |
 | **Radio** | $200 at the hardware stores. Place it, press `E`, paste a YouTube link. Everyone nearby hears the same song. |
 | **Tattoo machine** | $250 at the hardware stores. Left click on a friend or right click for yourself, then draw on the skin. Mix any color with the color wheel. |
 | **Minimap** | `N` show/hide, `K` whole map, `,` and `.` zoom. |
 | **Police dog** | Some patrols have a dog that smells drugs. Walk away before it barks, or throw a Dog Treat ($8 at Gas-Mart). It attacks anyone who hurts an officer or the dog. It can be knocked out or shot. |
 
 The full instructions are in `README.txt` inside the ZIP.
+
+## Also needed from Nexus Mods
+
+These are not in the ZIP, their authors do not allow that. Every player downloads them (free Nexus account), opens each ZIP and copies its `Mods` folder into the Schedule I folder. Use exactly these versions. Do not install "Home Brew" on its own, it is already in the Drug Pack.
+
+| Mod | Version |
+| --- | --- |
+| [Drug Pack - All In One](https://www.nexusmods.com/schedule1/mods/3291) | 2.8.13 |
+| [Add NPCs](https://www.nexusmods.com/schedule1/mods/3296) | 1.0.9 |
+| [Art Studio](https://www.nexusmods.com/schedule1/mods/3429) | 1.0.0 |
+| [Hyland Interiors PART 1 (IL2CPP)](https://www.nexusmods.com/schedule1/mods/3354) | 0.8.3 |
+| [Tony Hawk Skate Mod](https://www.nexusmods.com/schedule1/mods/3398) | 3.1 |
+| [Underwear Palette](https://www.nexusmods.com/schedule1/mods/3393) | 1.1 |
 
 ## Turn off or remove
 
