@@ -29,6 +29,8 @@ The full instructions are in `README.txt` inside the ZIP.
 
 These are not in the ZIP, their authors do not allow that. Every player downloads them (free Nexus account), opens each ZIP and copies its `Mods` folder into the Schedule I folder. Use exactly these versions. Do not install "Home Brew" on its own, it is already in the Drug Pack.
 
+Without them you get stuck at **"Spawning player"** when you join. `1 Install.bat` checks every file and tells you exactly which mod is missing or has another version. If Nexus already shows a newer version, take the version below from "Old files".
+
 | Mod | Version |
 | --- | --- |
 | [Drug Pack - All In One](https://www.nexusmods.com/schedule1/mods/3291) | 2.8.13 |
